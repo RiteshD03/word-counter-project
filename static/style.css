@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    width: 400px;
+    margin: 70px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #aaa;
+}
+
+button {
+    padding: 10px 20px;
+    background: royalblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: navy;
+}
+
+.result {
+    color: green;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.error {
+    color: red;
+    margin-top: 20px;
+}
